@@ -1,7 +1,7 @@
 # 📘 Dict-O-Day
 
 *Dict-O-Day* is a mobile application that focuses on improving *Spoken English proficiency* through daily vocabulary training. The app acts as a *personal vocabulary trainer and dictionary*, helping users learn, retain, and apply new words in conversation with correct pronunciation.
-
+I am Riyazuddeen K
 ---
 
 ## 🌟 Features
